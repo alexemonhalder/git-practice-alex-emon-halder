@@ -3,4 +3,8 @@
 Name: Alex Emon Halder
 
 ## Description
-This is a practice project to learn Git basics like initialization, staging, and committing files.
+A simple Git practice project to learn:
+- Branching
+- Merging
+- Basic Python functions
+- GitHub workflow
